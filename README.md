@@ -20,20 +20,12 @@ nbdime config-git --enable
 ## Repo structure
 
 ```
-data/splits/     train/val/test splits everyone uses
+data/splits/     train/val/test splits everyone can use
 src/             shared code (settings, data loading, evaluation)
-notebooks/       one notebook per step, run in order
-results/         metrics and figures
+notebooks/       one notebook per step, so we can run in order
+results/         metrics and figures after notebooks are run
 ```
-
-## Team workflow
-
-- Run `git pull` before you start working.
-- Commit small changes often, and push when done.
-- Change shared settings only in `src/config.py`, and tell the group.
-- Don't commit model checkpoints (they're in `.gitignore`).
 
 ## Team
 
 Agnes, Avalon, Cadie, Ghaida, Luisa, Neha
->>>>>>> 6e6082e (Initial project setup: top-level folders, .gitignore, requirements, README)

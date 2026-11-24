@@ -1,0 +1,22 @@
+# Model checkpoints and training outputs (too big for GitHub)
+checkpoints/
+outputs/
+*.pt
+*.bin
+*.safetensors
+runs/
+
+# Raw downloaded data (re-downloaded by src/data.py)
+data/raw/
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Mac / editor
+.DS_Store
+.vscode/
+.idea/

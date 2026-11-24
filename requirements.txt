@@ -1,0 +1,10 @@
+# Python packages needed to run this project.
+# Install with: pip install -r requirements.txt
+# Add new packages here (one per line) if you need them.
+
+torch
+transformers>=4.46
+accelerate
+datasets
+scikit-learn
+pandas

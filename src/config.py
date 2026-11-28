@@ -7,7 +7,7 @@ and everyone tell the group when you do."""
 # ---------------------------------------------------------------------------
 # BERT-base (110M parameters): so it's fast enough to train on a laptop or DataHub.
 # "uncased" lowercases all text before tokenizing.
-MODEL_NAME = "bert-base-uncased"
+MODEL_NAME = "bert-base-cased"
 
 # ---------------------------------------------------------------------------
 # Reproducibility
@@ -40,15 +40,15 @@ MAX_LENGTH = 128
 
 # Step size for updating weights. The BERT paper recommends 2e-5 to 5e-5;
 # small values avoid erasing what BERT learned in pretraining.
-LEARNING_RATE = 2e-5
+LEARNING_RATE = 1e-5
 
 # Tweets per training step. 16 is a standard BERT choice;
 # use 8 on an 8 GB laptop if you run out of memory.
-BATCH_SIZE = 16
+BATCH_SIZE = 8
 
 # Passes through the training data. The BERT paper uses 2-4; more risks
 # overfitting on a small dataset. The best epoch (on validation) is kept.
-NUM_EPOCHS = 4
+NUM_EPOCHS = 5
 
 # ---------------------------------------------------------------------------
 # PET (pattern-exploiting training)

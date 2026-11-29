@@ -1,8 +1,16 @@
 import os
 import pandas as pd
 from sklearn.model_selection import train_test_split
+import emoji
+from src.config import TRAIN_PATH, TEST_PATH, SPLIT_DIR, VAL_FRACTION, SEED, DEMOJIZE
 
-from src.config import TRAIN_PATH, TEST_PATH, SPLIT_DIR, VAL_FRACTION, SEED
+
+def clean_text(text):
+    # Prepare a tweet for BERT. Used by all three techniques so preprocessing matches.
+    # Converts emojis to words (e.g. 🙃 -> " upside-down face "), since BERT's vocabulary turns most emojis into [UNK]."""
+    if DEMOJIZE:
+        text = emoji.demojize(text, delimiters=(" ", " ")).replace("_", " ")
+    return text
 
 
 def load_raw():

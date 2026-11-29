@@ -7,7 +7,7 @@ and everyone tell the group when you do."""
 # ---------------------------------------------------------------------------
 # BERT-base (110M parameters): so it's fast enough to train on a laptop or DataHub.
 # "uncased" lowercases all text before tokenizing.
-MODEL_NAME = "bert-base-cased"
+MODEL_NAME = "google-bert/bert-base-cased"
 
 # ---------------------------------------------------------------------------
 # Reproducibility
@@ -31,6 +31,10 @@ SPLIT_DIR = "data/splits"
 # the best epoch and to find the heuristics the model relies on (adversarial training).
 VAL_FRACTION = 0.15
 
+# Convert emojis to words (e.g. 🙃 -> "upside-down face") before tokenizing,
+# since BERT's vocabulary turns most emojis into [UNK].
+DEMOJIZE = True
+
 # ---------------------------------------------------------------------------
 # Training
 # ---------------------------------------------------------------------------
@@ -46,9 +50,23 @@ LEARNING_RATE = 1e-5
 # use 8 on an 8 GB laptop if you run out of memory.
 BATCH_SIZE = 8
 
+# Penalizes large weights to reduce overfitting.
+WEIGHT_DECAY = 0.01
+
 # Passes through the training data. The BERT paper uses 2-4; more risks
 # overfitting on a small dataset. The best epoch (on validation) is kept.
 NUM_EPOCHS = 5
+
+# Keep the epoch with the best validation MCC (not the lowest loss): the lowest-loss
+# epoch tended to predict everything as non-sarcastic.
+METRIC_FOR_BEST_MODEL = "eval_mcc"
+
+# Stop training if validation MCC doesn't improve for this many epochs.
+EARLY_STOPPING_PATIENCE = 2
+
+# Decision threshold: predict "sarcastic" if P(sarcastic) >= this value.
+# 0.5 is the default used for the main comparison across all three techniques.
+CLASSIFICATION_THRESHOLD = 0.5
 
 # ---------------------------------------------------------------------------
 # PET (pattern-exploiting training)

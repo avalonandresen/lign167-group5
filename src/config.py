@@ -5,8 +5,7 @@ and everyone tell the group when you do."""
 # ---------------------------------------------------------------------------
 # Model
 # ---------------------------------------------------------------------------
-# BERT-base (110M parameters): so it's fast enough to train on a laptop or DataHub.
-# "uncased" lowercases all text before tokenizing.
+# # "cased" keeps capitalization, which can signal sarcasm (e.g. "GREAT")
 MODEL_NAME = "google-bert/bert-base-cased"
 
 # ---------------------------------------------------------------------------
@@ -42,19 +41,18 @@ DEMOJIZE = True
 # so 128 covers nearly all of them and saves memory and time.
 MAX_LENGTH = 128
 
-# Step size for updating weights. The BERT paper recommends 2e-5 to 5e-5;
-# small values avoid erasing what BERT learned in pretraining.
+# Step size for updating weights. Kept small (below the BERT paper's 2e-5 to 5e-5)
+# because our dataset is small and training was unstable at higher rates.
 LEARNING_RATE = 1e-5
 
-# Tweets per training step. 16 is a standard BERT choice;
-# use 8 on an 8 GB laptop if you run out of memory.
+# Tweets per training step. 8 fits on smaller GPUs and 8 GB laptops
 BATCH_SIZE = 8
 
-# Penalizes large weights to reduce overfitting.
+# Penalizes large weights to reduce overfitting
 WEIGHT_DECAY = 0.01
 
-# Passes through the training data. The BERT paper uses 2-4; more risks
-# overfitting on a small dataset. The best epoch (on validation) is kept.
+# Maximum passes through the training data. Training usually stops earlier
+# because of early stopping (below)
 NUM_EPOCHS = 5
 
 # Keep the epoch with the best validation MCC (not the lowest loss): the lowest-loss

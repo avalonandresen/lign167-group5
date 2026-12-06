@@ -3,7 +3,7 @@
 # Add new packages here (one per line) if you need them.
 
 torch
-transformers>=4.46
+transformers>=4.46,<5
 accelerate
 datasets
 scikit-learn

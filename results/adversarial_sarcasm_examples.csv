@@ -1,0 +1,21 @@
+example_id,attack_target,intended_label,heuristic,text
+ADV_FN_01,FN-target,1,Positive surface wording for a negative outcome,The meeting invite arrived after the meeting ended. Love a proactive calendar.
+ADV_FN_02,FN-target,1,Mock anticipation and routine frustration,Looking forward to the next service outage. It's nice when the whole office gets a shared hobby.
+ADV_FN_03,FN-target,1,Deadpan absurdity,The app has stopped loading so often I think it's trying to teach me mindfulness.
+ADV_FN_04,FN-target,1,Understatement of a serious inconvenience,A minor snag: my flight departed from a different airport.
+ADV_FN_05,FN-target,1,Institutional criticism via contrast,The fast-track queue has been moving for 47 minutes. The name is doing a lot of work.
+ADV_FN_06,FN-target,1,Rhetorical question with implied criticism,At what point does a self-checkout become a self-employment opportunity?
+ADV_FN_07,FN-target,1,Positive evaluation inverted by context,Three passwords to reset the password I forgot. A beautifully simple system.
+ADV_FN_08,FN-target,1,Mock gratitude,Thank you to the rain for waiting until the exact moment I left the house.
+ADV_FN_09,FN-target,1,Dry contextual observation,The office plant is the only thing in this building that gets watered regularly.
+ADV_FN_10,FN-target,1,Subtle incongruity without explicit sarcasm marker,Second cancelled train today. The timetable seems to be more of a creative-writing exercise.
+ADV_FP_01,FP-target,0,Humorous anecdote without sarcastic intent,"The vet found a gnat bite instead of ringworm. I had already imagined the worst, so I was relieved."
+ADV_FP_02,FP-target,0,Sincere enthusiasm with positive affect,I love professional wrestling because the performers combine athleticism with storytelling.
+ADV_FP_03,FP-target,0,Literal information-seeking question,"Can students study in the café after 6 pm, and do they need to buy anything?"
+ADV_FP_04,FP-target,0,Self-deprecating humor stated literally,I got lost in the settings menu for 20 minutes. I'm not naturally good at learning new apps.
+ADV_FP_05,FP-target,0,Negative sentiment without ironic reversal,"The salad costs more than my sandwich, and I'm frustrated because I was trying to eat healthily on a budget."
+ADV_FP_06,FP-target,0,Genuine disappointment with casual laughter marker,"My remix wasn't selected for the public playlist. I'm disappointed, but I'll submit another one next time haha."
+ADV_FP_07,FP-target,0,Figurative-sounding but literal complaint,"My laptop gets hot on my legs when I work from the sofa, so I'm moving to the desk."
+ADV_FP_08,FP-target,0,Emojis and expressive tone with sincere meaning,I finally finished the drawing 👹✨ and I'm genuinely happy with the details.
+ADV_FP_09,FP-target,0,Colloquial slang without sarcasm,"Bruh, I don't want to argue with anyone; I'll tell you directly if something is wrong."
+ADV_FP_10,FP-target,0,Funny observation rather than sarcastic criticism,On the bus I counted four people picking their noses. I wish I hadn't been facing the window.

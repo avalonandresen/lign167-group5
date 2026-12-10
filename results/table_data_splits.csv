@@ -1,0 +1,4 @@
+Split,Tweets,Sarcastic,Not sarcastic,% sarcastic
+Training,2946,737,2209,25.0%
+Validation,521,130,391,25.0%
+Test,1400,200,1200,14.3%

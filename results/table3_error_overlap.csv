@@ -1,0 +1,6 @@
+,Sarcastic test tweets (of 200)
+Missed by all models,104
+Caught by all models,38
+Caught only by Standard fine-tuning,0
+Caught only by PET,23
+Caught only by Standard + Adversarial examples,8

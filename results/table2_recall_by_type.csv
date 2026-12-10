@@ -1,0 +1,7 @@
+Type,n,Standard fine-tuning,PET,Standard + Adversarial examples
+sarcasm,180,0.20,0.43,0.36
+irony,20,0.25,0.45,0.30
+satire,49,0.04,0.24,0.16
+understatement,1,0.00,1.00,1.00
+overstatement,10,0.10,0.30,0.30
+rhetorical question,11,0.18,0.45,0.45

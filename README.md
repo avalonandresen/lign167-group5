@@ -29,17 +29,6 @@ results/         metrics and figures after notebooks are run
 ## Team
 
 Agnes, Avalon, Cadie, Ghaida, Luisa, Neha
-
-## Current Responsibilities (as of 11.23.26)
-
-Step 1, Setup: Avalon & Luisa
- - We did do data cleaning and initial setup of files + repo
-
-Step 2, Model 1 (Fine-tuned BERT): Neha
-
-Step 3, Model 2 (PET): Ghaida
-
-Step 4, Model 3 (Adversarial Model):
  - Adversarial dataset additions (“LLM-as-a-judge” step): Cadie
  - Adversarial model training: Agnes
 

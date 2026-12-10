@@ -29,7 +29,3 @@ results/         metrics and figures after notebooks are run
 ## Team
 
 Agnes, Avalon, Cadie, Ghaida, Luisa, Neha
- - Adversarial dataset additions (“LLM-as-a-judge” step): Cadie
- - Adversarial model training: Agnes
-
-Final step, Evaluation & Analysis: Luisa & Avalon

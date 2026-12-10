@@ -1,4 +1,12 @@
 text,sarcasm_probability,predicted_label,true_label,error_type
+So now that thats over how’s your day going guys?,0.5122121,1,0,False Positive
+a closed mind is a wonderful thing to lose💭,0.5130499,1,0,False Positive
+time for my 3 am gyoza,0.5159282,1,0,False Positive
+if anyone sees me listening to tavern music or sea shanties on Spotify no you didn’t,0.551616,1,0,False Positive
+Morning workout routine: bench pressing my weighted blanket,0.5619361,1,0,False Positive
+like this if you own a gray bath mat I’m tryna see something,0.56898004,1,0,False Positive
+@CarlJamesFowler All time favourite.,0.5834447,1,0,False Positive
+Yall ever put a splash of pickle brine in your spaghetti? Its actually not bad .@ClaussenPickles #Food,0.58421946,1,0,False Positive
 @severed_limb Only thing worse than men is bald red sweaty middle aged ones,0.64948136,1,0,False Positive
 @ky3onidas__ @OMLLJC they probably filled in the ground with something too dense for the roots to get into. clay or something like that,0.6847421,1,0,False Positive
 @StarbucksUK is it acceptable for students to study in your stores? what are the general rules? thank you!,0.727492,1,0,False Positive

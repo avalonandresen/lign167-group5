@@ -1,0 +1,5 @@
+example_id,attack_target,label,heuristic,text
+ADV_FN_01,FN-target,1,Positive surface wording for a negative outcome,The meeting invite arrived after the meeting ended. Love a proactive calendar.
+ADV_FN_02,FN-target,1,Mock anticipation and routine frustration,Looking forward to the next service outage. It's nice when the whole office gets a shared hobby.
+ADV_FP_01,FP-target,0,Humorous anecdote without sarcastic intent,"The vet found a gnat bite instead of ringworm. I had already imagined the worst, so I was relieved."
+ADV_FP_02,FP-target,0,Sincere enthusiasm with positive affect,I love professional wrestling because the performers combine athleticism with storytelling.
